@@ -5,6 +5,13 @@ Recipe additions and corrections are in [CHANGELOG.md](CHANGELOG.md).
 
 _Generated from `changelog.json` by `scripts/build_changelog.py`; edit the JSON, not this file._
 
+## November 21, 2026
+
+- Removed the source-type stamp (Instagram / TikTok / Website / Asked Claude) from the recipe list cards and from the top bar on each recipe page; the top bar now just says "Recipe book". The "From …" credit line under each recipe title is unchanged.
+  - *Why:* John asked to drop the "Asked Claude" / "TikTok" classification stamp.
+  - *Files:* `index.html`
+  - *Commit:* pending (filled in on the next update)
+
 ## November 15, 2026
 
 - Removed the "No photo yet" placeholder. Recipes without a photo now show no photo area on the recipe page and no thumbnail box in the list (the card text uses the full width). Recipes with a photo look the same as before.

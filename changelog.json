@@ -276,5 +276,14 @@
     "type": "changed",
     "summary": "Step 2 title \"Add spices\" → \"Add potato and spices\".",
     "why": "John noticed the potato is added in that step but the title only mentioned spices."
+  },
+  {
+    "date": "2026-11-21",
+    "type": "system",
+    "summary": "Removed the source-type stamp (Instagram / TikTok / Website / Asked Claude) from the recipe list cards and from the top bar on each recipe page; the top bar now just says \"Recipe book\". The \"From …\" credit line under each recipe title is unchanged.",
+    "why": "John asked to drop the \"Asked Claude\" / \"TikTok\" classification stamp.",
+    "files": [
+      "index.html"
+    ]
   }
 ]
