@@ -10,7 +10,7 @@ _Generated from `changelog.json` by `scripts/build_changelog.py`; edit the JSON,
 - Removed the source-type stamp (Instagram / TikTok / Website / Asked Claude) from the recipe list cards and from the top bar on each recipe page; the top bar now just says "Recipe book". The "From …" credit line under each recipe title is unchanged.
   - *Why:* John asked to drop the "Asked Claude" / "TikTok" classification stamp.
   - *Files:* `index.html`
-  - *Commit:* pending (filled in on the next update)
+  - *Commit:* [f6b914a](https://github.com/jgnca/la-familia-recipes/commit/f6b914a)
 
 ## November 15, 2026
 
