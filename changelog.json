@@ -286,5 +286,12 @@
       "index.html"
     ],
     "commit": "f6b914a"
+  },
+  {
+    "date": "2026-11-22",
+    "recipe": "red-lentil-soup",
+    "type": "changed",
+    "summary": "Added a note: Japanese sweet potato can replace the Yukon Gold (peel it, use one small one; sweeter and thicker, may need more water).",
+    "why": "John asked about Japanese yams as a substitute and wanted the tips in the recipe."
   }
 ]

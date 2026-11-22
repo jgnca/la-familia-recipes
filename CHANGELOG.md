@@ -5,6 +5,11 @@ Changes to the book itself are in [SYSTEM-CHANGES.md](SYSTEM-CHANGES.md).
 
 _Generated from `changelog.json` by `scripts/build_changelog.py`; edit the JSON, not this file._
 
+## November 22, 2026
+
+- **Changed · Red Lentil Soup:** Added a note: Japanese sweet potato can replace the Yukon Gold (peel it, use one small one; sweeter and thicker, may need more water).
+  - *Why:* John asked about Japanese yams as a substitute and wanted the tips in the recipe.
+
 ## November 20, 2026
 
 - **Changed · Red Lentil Soup:** Step 2 title "Add spices" → "Add potato and spices".
