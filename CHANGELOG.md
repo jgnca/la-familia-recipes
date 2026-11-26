@@ -7,6 +7,8 @@ _Generated from `changelog.json` by `scripts/build_changelog.py`; edit the JSON,
 
 ## November 26, 2026
 
+- **Changed · Warm Brussels Sprout Salad with Egg and Croutons:** Added homemade croutons: ingredients "1½ cups homemade croutons" → 3 cups bread cubes with 2 tbsp olive oil, ¼ tsp salt and a pinch of pepper. New steps bake the croutons at 375°F for 12–15 min, then turn the oven up to 425°F for the sprouts (preheat 425°F → 375°F). Note "warm soft croutons for the last 3 minutes" → "croutons can be made a day ahead". Time about 40 min → about 1 hr.
+  - *Why:* John asked for a section on baking the croutons, at 375°F so they don't burn, with a reminder to turn the oven up to 425°F after they come out.
 - **Added · Warm Brussels Sprout Salad with Egg and Croutons:** Added Warm Brussels Sprout Salad with Egg and Croutons, written by Claude using only the ingredients John's wife chose: Brussels sprouts, olive oil, red wine vinegar, thyme, homemade croutons, hard-boiled egg, salt and black pepper.
 
 ## November 25, 2026

@@ -1529,7 +1529,7 @@
     },
     "servings": 4,
     "servingsLabel": "servings",
-    "time": "About 40 min",
+    "time": "About 1 hr",
     "tags": [
       "thanksgiving",
       "vegetarian",
@@ -1587,15 +1587,30 @@
         "name": "black pepper (for dressing)"
       },
       {
-        "amount": 1.5,
+        "amount": 3,
         "unit": "cup",
-        "name": "homemade croutons"
+        "name": "bread, cut in ¾-inch cubes (day-old is best)"
+      },
+      {
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "olive oil (for croutons)"
+      },
+      {
+        "amount": 0.25,
+        "unit": "tsp",
+        "name": "salt (for croutons)"
+      },
+      {
+        "amount": 1,
+        "unit": "pinch",
+        "name": "black pepper (for croutons)"
       }
     ],
     "steps": [
       {
         "title": "Preheat the oven",
-        "text": "Set a rack in the upper-middle position and preheat the oven to 425°F. Trim and halve the sprouts while it heats."
+        "text": "Set a rack in the upper-middle position and preheat the oven to 375°F for the croutons. Trim and halve the sprouts while it heats."
       },
       {
         "title": "Boil the eggs",
@@ -1603,12 +1618,25 @@
         "minutes": 10
       },
       {
+        "title": "Make the croutons",
+        "text": "On a rimmed sheet pan, toss {10} with {11}, {12} and {13}. Spread them in one layer."
+      },
+      {
+        "title": "Bake the croutons",
+        "text": "Put the pan in the oven at 375°F and bake until golden and crisp, 12–15 minutes, stirring halfway.",
+        "minutes": 12
+      },
+      {
+        "title": "Turn the oven up to 425°F",
+        "text": "Take the croutons out, tip them onto a plate, and turn the oven up to 425°F for the sprouts. Give it about 5–10 minutes to heat while you season the sprouts."
+      },
+      {
         "title": "Season the sprouts",
-        "text": "On a rimmed sheet pan, toss {0} with {1}, {2}, {3} and half of {4}. Turn them cut-side down."
+        "text": "On the same sheet pan, toss {0} with {1}, {2}, {3} and half of {4}. Turn them cut-side down."
       },
       {
         "title": "Roast",
-        "text": "Put the pan in the oven and roast until the cut sides are deeply browned and the sprouts are tender, 20–25 minutes. Don't stir.",
+        "text": "Once the oven reaches 425°F, put the pan in and roast until the cut sides are deeply browned and the sprouts are tender, 20–25 minutes. Don't stir.",
         "minutes": 20
       },
       {
@@ -1621,9 +1649,9 @@
       },
       {
         "title": "Toss and serve",
-        "text": "Take the pan out of the oven. Add the hot sprouts to the bowl and toss with the vinaigrette. Top with the eggs and {10} right before serving so the croutons stay crunchy."
+        "text": "Take the pan out of the oven. Add the hot sprouts to the bowl and toss with the vinaigrette. Top with the eggs and croutons right before serving so the croutons stay crunchy."
       }
     ],
-    "notes": "If the croutons have gone soft, warm them on the sheet pan for the last 3 minutes of roasting."
+    "notes": "Croutons can be made a day ahead; store them airtight at room temperature."
   }
 ]
