@@ -5,6 +5,10 @@ Changes to the book itself are in [SYSTEM-CHANGES.md](SYSTEM-CHANGES.md).
 
 _Generated from `changelog.json` by `scripts/build_changelog.py`; edit the JSON, not this file._
 
+## November 25, 2026
+
+- **Added · Thyme Roasted Carrots with Whipped Honey Ricotta:** Added Thyme Roasted Carrots with Whipped Honey Ricotta, from Summer's TikTok (shared by samanthagee23). The source uses olive oil without listing it, so 2 tbsp was added; salt and pepper ("to taste") set to 1 tsp and ¼ tsp; walnuts set to ¼ cup and drizzling honey to 1 tbsp (both optional, no amounts given).
+
 ## November 22, 2026
 
 - **Changed · Red Lentil Soup:** Added a note: Japanese sweet potato can replace the Yukon Gold (peel it, use one small one; sweeter and thicker, may need more water).
