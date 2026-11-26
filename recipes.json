@@ -1518,5 +1518,112 @@
       }
     ],
     "notes": "Make ahead: whip the ricotta and wash and trim the carrots up to a day ahead. Refrigerate them separately, then roast and assemble right before serving.\nThinner carrots cook faster; check them at the low end of the time."
+  },
+  {
+    "id": "warm-brussels-sprout-salad-egg-croutons",
+    "title": "Warm Brussels Sprout Salad with Egg and Croutons",
+    "description": "Roasted thyme Brussels sprouts tossed warm in a red wine vinaigrette, topped with chopped hard-boiled egg and homemade croutons.",
+    "source": {
+      "type": "question",
+      "label": "Asked Claude, made with only the ingredients John's wife picked"
+    },
+    "servings": 4,
+    "servingsLabel": "servings",
+    "time": "About 40 min",
+    "tags": [
+      "thanksgiving",
+      "vegetarian",
+      "baked"
+    ],
+    "addedAt": "2026-11-26T09:10:00-08:00",
+    "ingredients": [
+      {
+        "amount": 1.5,
+        "unit": "lb",
+        "name": "Brussels sprouts, trimmed and halved"
+      },
+      {
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "olive oil (for roasting)"
+      },
+      {
+        "amount": 0.75,
+        "unit": "tsp",
+        "name": "salt (for roasting)"
+      },
+      {
+        "amount": 0.25,
+        "unit": "tsp",
+        "name": "black pepper (for roasting)"
+      },
+      {
+        "amount": 1,
+        "unit": "tbsp",
+        "name": "fresh thyme leaves (or 1 tsp dried), divided"
+      },
+      {
+        "amount": 4,
+        "name": "large eggs"
+      },
+      {
+        "amount": 3,
+        "unit": "tbsp",
+        "name": "olive oil (for dressing)"
+      },
+      {
+        "amount": 1.5,
+        "unit": "tbsp",
+        "name": "red wine vinegar"
+      },
+      {
+        "amount": 0.25,
+        "unit": "tsp",
+        "name": "salt (for dressing)"
+      },
+      {
+        "amount": 0.125,
+        "unit": "tsp",
+        "name": "black pepper (for dressing)"
+      },
+      {
+        "amount": 1.5,
+        "unit": "cup",
+        "name": "homemade croutons"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Preheat the oven",
+        "text": "Set a rack in the upper-middle position and preheat the oven to 425°F. Trim and halve the sprouts while it heats."
+      },
+      {
+        "title": "Boil the eggs",
+        "text": "Put {5} in a saucepan, cover with cold water by an inch and bring to a boil. Cover, take off the heat and let sit 10 minutes, then move to ice water.",
+        "minutes": 10
+      },
+      {
+        "title": "Season the sprouts",
+        "text": "On a rimmed sheet pan, toss {0} with {1}, {2}, {3} and half of {4}. Turn them cut-side down."
+      },
+      {
+        "title": "Roast",
+        "text": "Put the pan in the oven and roast until the cut sides are deeply browned and the sprouts are tender, 20–25 minutes. Don't stir.",
+        "minutes": 20
+      },
+      {
+        "title": "Make the vinaigrette",
+        "text": "While the sprouts roast, whisk {6}, {7}, {8}, {9} and the rest of the thyme in a large serving bowl."
+      },
+      {
+        "title": "Prep the eggs",
+        "text": "Peel the eggs and roughly chop or quarter them."
+      },
+      {
+        "title": "Toss and serve",
+        "text": "Take the pan out of the oven. Add the hot sprouts to the bowl and toss with the vinaigrette. Top with the eggs and {10} right before serving so the croutons stay crunchy."
+      }
+    ],
+    "notes": "If the croutons have gone soft, warm them on the sheet pan for the last 3 minutes of roasting."
   }
 ]

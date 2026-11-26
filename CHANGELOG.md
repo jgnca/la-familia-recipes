@@ -5,6 +5,10 @@ Changes to the book itself are in [SYSTEM-CHANGES.md](SYSTEM-CHANGES.md).
 
 _Generated from `changelog.json` by `scripts/build_changelog.py`; edit the JSON, not this file._
 
+## November 26, 2026
+
+- **Added · Warm Brussels Sprout Salad with Egg and Croutons:** Added Warm Brussels Sprout Salad with Egg and Croutons, written by Claude using only the ingredients John's wife chose: Brussels sprouts, olive oil, red wine vinegar, thyme, homemade croutons, hard-boiled egg, salt and black pepper.
+
 ## November 25, 2026
 
 - **Added · Thyme Roasted Carrots with Whipped Honey Ricotta:** Added Thyme Roasted Carrots with Whipped Honey Ricotta, from Summer's TikTok (shared by samanthagee23). The source uses olive oil without listing it, so 2 tbsp was added; salt and pepper ("to taste") set to 1 tsp and ¼ tsp; walnuts set to ¼ cup and drizzling honey to 1 tbsp (both optional, no amounts given).
