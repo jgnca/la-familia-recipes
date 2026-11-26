@@ -1653,5 +1653,194 @@
       }
     ],
     "notes": "Croutons can be made a day ahead; store them airtight at room temperature."
+  },
+  {
+    "id": "holiday-baked-mac-and-cheese",
+    "title": "Holiday Baked Mac and Cheese",
+    "description": "Southern-style baked mac and cheese with a five-cheese blend, a creamy stovetop cheese sauce and an egg custard that sets so it slices cleanly.",
+    "source": {
+      "type": "web",
+      "label": "Dabrionne | Days with Dae (Substack)",
+      "url": "https://dabrionne.substack.com/p/holiday-baked-mac-and-cheese"
+    },
+    "servings": 12,
+    "servingsLabel": "servings",
+    "time": "About 1 hr 15 min",
+    "tags": [
+      "pasta",
+      "baked",
+      "vegetarian",
+      "thanksgiving"
+    ],
+    "addedAt": "2026-11-26T12:15:00-08:00",
+    "ingredients": [
+      {
+        "amount": 1.5,
+        "unit": "lb",
+        "name": "elbow macaroni"
+      },
+      {
+        "amount": 2,
+        "unit": "cup",
+        "name": "Colby, freshly shredded"
+      },
+      {
+        "amount": 2,
+        "unit": "cup",
+        "name": "Pepper Jack, freshly shredded"
+      },
+      {
+        "amount": 2,
+        "unit": "cup",
+        "name": "mild cheddar, freshly shredded"
+      },
+      {
+        "amount": 2,
+        "unit": "cup",
+        "name": "sharp cheddar, freshly shredded"
+      },
+      {
+        "amount": 2,
+        "unit": "cup",
+        "name": "mozzarella, shredded"
+      },
+      {
+        "amount": 1,
+        "unit": "tsp",
+        "name": "seasoned salt"
+      },
+      {
+        "amount": 1,
+        "unit": "tsp",
+        "name": "black pepper"
+      },
+      {
+        "amount": 1,
+        "unit": "tsp",
+        "name": "smoked paprika"
+      },
+      {
+        "amount": 1,
+        "unit": "pinch",
+        "name": "ground mustard"
+      },
+      {
+        "amount": 1.75,
+        "unit": "cup",
+        "name": "evaporated milk (for the custard)"
+      },
+      {
+        "amount": 2,
+        "name": "large eggs"
+      },
+      {
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "salted butter (for the sauce)"
+      },
+      {
+        "amount": 0.75,
+        "unit": "cup",
+        "name": "heavy cream"
+      },
+      {
+        "amount": 1,
+        "unit": "cup",
+        "name": "evaporated milk (for the sauce)"
+      },
+      {
+        "amount": 1,
+        "unit": "tbsp",
+        "name": "salted butter (for greasing the dish)"
+      },
+      {
+        "amount": 1,
+        "unit": "tbsp",
+        "name": "salted butter (for the top)"
+      },
+      {
+        "amount": 1,
+        "unit": "pinch",
+        "name": "smoked paprika (for sprinkling)"
+      },
+      {
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "chopped chives (for garnish)"
+      },
+      {
+        "amount": 1,
+        "unit": "pinch",
+        "name": "salt, to taste"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Preheat the oven",
+        "text": "Set a rack in the middle of the oven and preheat to 360°F. Put a large pot of salted water on to boil. Both heat while you prep."
+      },
+      {
+        "title": "Shred the cheese",
+        "text": "Shred {1}, {2}, {3}, {4} and {5} and toss them together in a large bowl. This is the cheese blend; it gets used in three parts."
+      },
+      {
+        "title": "Mix the seasoning",
+        "text": "In a small bowl, mix {6}, {7}, {8} and {9}. Half goes in the sauce, half into the pasta."
+      },
+      {
+        "title": "Make the egg custard",
+        "text": "Whisk {10} and {11} until smooth. Set aside."
+      },
+      {
+        "title": "Boil the pasta",
+        "text": "Boil {0} for just 4 minutes; it finishes cooking in the oven. Drain and return it to the pot (run a little water over the pot first if it's very hot).",
+        "minutes": 4
+      },
+      {
+        "title": "Start the sauce",
+        "text": "Melt {12} in a saucepan over medium heat. Add half of the seasoning mix and stir for about 1 minute.",
+        "minutes": 1
+      },
+      {
+        "title": "Add the milk and cream",
+        "text": "Slowly whisk in {14} and {13}. Warm until it just starts to simmer. Don't let it boil, or the sauce can separate."
+      },
+      {
+        "title": "Melt in the cheese",
+        "text": "Take the pan off the heat and gradually stir in just under a third of the cheese blend (3 cups at the original size) until smooth. Taste and adjust with {19} or more pepper."
+      },
+      {
+        "title": "Sauce the pasta",
+        "text": "Pour the sauce over the macaroni right away and stir to coat. Let it cool for a few minutes so the eggs won't scramble in the next step."
+      },
+      {
+        "title": "Add custard and cheese",
+        "text": "Gently stir in the egg custard, the rest of the seasoning mix, and a little under half of the cheese blend (4½ cups at the original size). Mix well."
+      },
+      {
+        "title": "Fill the dish",
+        "text": "Grease a 9×13-inch ceramic baking dish with {15} and spread the macaroni in evenly."
+      },
+      {
+        "title": "Top it",
+        "text": "Cover with the rest of the cheese blend (about 2½ cups). Cut {16} into 5 pieces and dot them over the top, then sprinkle lightly with {17}."
+      },
+      {
+        "title": "Bake",
+        "text": "Put the dish in the oven on the middle rack and bake uncovered at 360°F for 20 minutes.",
+        "minutes": 20
+      },
+      {
+        "title": "Broil",
+        "text": "Leave the dish on the middle rack and switch the oven to broil. Broil about 2 minutes until golden and bubbly. Watch closely; it burns fast. Take it out when the center is hot and the custard is set.",
+        "minutes": 2
+      },
+      {
+        "title": "Rest and serve",
+        "text": "Let it rest 10–15 minutes so the custard sets and it slices cleanly. Garnish with {18} and serve.",
+        "minutes": 10
+      }
+    ],
+    "notes": "Servings aren't given in the original; a 9×13 dish with 1½ lb pasta serves about 12 as a side.\nShred cheese from blocks: it melts smoother than pre-shredded. An 8 oz block makes about 2 cups shredded (1 cup ≈ 4 oz). Pack shredded cheese gently into the cup, or weigh it.\nTony Chachere's Creole Seasoning can replace the seasoned salt; it's saltier, so taste before adding more salt.\nStorage: cool completely, then keep sealed with the air pressed out, refrigerated, 3–4 days.\nReheating: microwave loosely covered in short bursts so it doesn't get oily, or cover and warm in a 325°F oven."
   }
 ]
