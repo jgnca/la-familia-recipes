@@ -5,6 +5,11 @@ Changes to the book itself are in [SYSTEM-CHANGES.md](SYSTEM-CHANGES.md).
 
 _Generated from `changelog.json` by `scripts/build_changelog.py`; edit the JSON, not this file._
 
+## December 20, 2026
+
+- **Changed · Red Lentil Soup:** Added an optional lime yogurt topping: 4 new ingredients (1 cup Greek yogurt or labneh, zest and 1–2 tsp juice of a lime or lemon, 1 small grated garlic clove (optional), a pinch of salt), a new step "Make the yogurt topping (optional)", and a line in "Finish and serve" to spoon it on. Added a note that Aleppo pepper or sumac can go on top and that sour cream works too.
+  - *Why:* John asked for it after he and his wife had red lentil soup with a citrus yogurt topping at Fava in Berkeley.
+
 ## November 26, 2026
 
 - **Added · Holiday Baked Mac and Cheese:** Added Holiday Baked Mac and Cheese from Dabrionne's Substack (Days with Dae). No substitutions. The original gives no yield; servings set to about 12 for a 9×13 dish.
